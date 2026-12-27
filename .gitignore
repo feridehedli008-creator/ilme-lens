@@ -1,0 +1,39 @@
+# BEGIN Lens Studio managed Agents-Docs block
+.mcp.json
+.cursor/mcp.json
+.vscode/mcp.json
+.codex/config.toml
+.claude/settings.local.json
+ls-live-instance.json
+ls-live-instance.json.tmp
+# END Lens Studio managed Agents-Docs block
+
+# Added by Lens Studio (LEAF plugin)
+leaf_plugin_settings.json
+
+# Lens Studio generated files
+/Cache/
+/Workspaces/
+/PluginsUserPreferences/
+/Support/
+*.lock
+.virtual-scene*.json
+.clad/
+.run/
+.claude/
+.codex/
+.cursor/
+.vscode/
+
+# Not part of this Lens
+/namebridge/
+/cognizant-agentic-web/
+/machine-age/
+/learn-ar-specs/
+/screenshots/
+/video/
+/PROGRESS.md
+/DEVPOST.md
+/VIDEO.md
+/LENS-*.md
+/Packages/AiPreviewAgent*
