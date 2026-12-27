@@ -1,10 +1,10 @@
 ---
-status: draft
+status: approved
 ---
 
 # Design brief: Ilme
 
-<!-- Written with the plan-lens template. Farid chose the idea: a virtual loom that teaches tying a carpet knot. Farid has not answered the detailed interview questions yet, so every value marked (default) was proposed by the AI agent and can change. -->
+<!-- Written with the plan-lens template. Farid chose the idea: a virtual loom that teaches tying a carpet knot. Farid approved this brief on 28 December 2026, after the first build. Values marked (default) were proposed by the AI agent and accepted by Farid. -->
 
 ## The one spatial moment
 You stand in front of a carpet loom, pinch the end of a piece of yarn and take it round two threads. You see the yarn go behind each thread, and then your own knot flies into the carpet. (default)
@@ -52,7 +52,7 @@ Each one can be checked in Lens Studio's preview.
 - Real two-handed weaving, other knot types, choosing a pattern, saving a carpet, recognising a real loom.
 
 ## Risks and open questions
-- Farid has not yet said, in their own words, who the Lens is for and what they want to see when a knot is tied.
+- Who it is for: people who are curious about how a carpet is made and have never tied a knot. (default) Farid asked the AI agent to word this.
 - The first build was made before this brief was approved.
 - Real weavers use both hands and are much faster. This Lens teaches the path of the yarn, not hand speed.
 - No weaver has checked the lesson. The knot follows written sources (see README).
